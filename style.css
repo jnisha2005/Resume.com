@@ -1,0 +1,37 @@
+
+body{
+    background-image:url("images/profile.background.png"); 
+    background-size: cover;
+    background-attachment: fixed ;
+    
+    
+}
+h2{
+    border-style: solid;
+    border-width: 2px;
+    border-color:  rgb(96, 13, 13);
+    border-radius: 6px 6px 6px 0px;
+    width: 150px;
+    padding: 10px;
+}
+h3{
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(107, 6, 6);
+    border-radius: 6px 6px 6px 0px;
+    width:200px;
+    padding: 10px;
+    
+}
+pre{
+    
+    font-family:Arial, Helvetica, sans-serif;
+}
+ul{
+    font-family:Arial, Helvetica, sans-serif;
+}
+table{
+    font-family:Arial, Helvetica, sans-serif;
+}
+tr:hover{
+    background-color:rgb(223, 27, 27)}
